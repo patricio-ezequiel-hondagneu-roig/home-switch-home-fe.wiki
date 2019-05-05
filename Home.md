@@ -2,4 +2,4 @@
 
 * ## [Información del Proyecto](https://github.com/patoezequiel/home-switch-home-fe/wiki/Informaci%C3%B3n-del-Proyecto)
 
-* ## [Minutas](https://github.com/FacundoCC/Proyecto-IS2-2019/wiki/Minutas)
+* ## [Minutas](https://github.com/patoezequiel/home-switch-home-fe/wiki/Minutas)
